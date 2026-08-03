@@ -1,10 +1,10 @@
-## DroidRun Examples
+## Mobilerun framework examples
 
-A small collection of runnable, agent-driven Python projects. Each folder contains a focused workflow with its own entrypoint, data, and logs.
+A small collection of runnable, agentic Python workflow examples for [`mobilerun`](https://github.com/droidrun/mobilerun), the open-source mobile automation framework (formerly known as droidrun). Each folder contains a focused workflow with its own entrypoint, data, and logs.
 
 
 ### Projects
-> Note: the examples given are based on droidrun version 0.4.0+. To see examples of older version see the `legacy/` folder.
+> Note: the examples given are based on droidrun version 0.4.0+, the predecessor of today's mobilerun framework. To see examples built on older versions, see the `legacy/` folder.
 
 - **LinkedInJobsScraper**
 	- Agentic workflow that searches LinkedIn for roles, evaluates matches, and prepares tailored applications.
@@ -26,12 +26,12 @@ A small collection of runnable, agent-driven Python projects. Each folder contai
 
 ### Learn More
 
-To learn more about Droidrun, take a look at the following resources:
+To learn more about Mobilerun, take a look at the following resources:
 
-- [Droidrun Documentation](https://docs.droidrun.ai/v3/overview) - learn about Droidrun features and references
+- [Mobilerun Documentation](https://docs.mobilerun.ai) - learn about Mobilerun features and references
 - [Benchmark](https://droidrun.ai/benchmark/) - Our latest benchmark scores.
 
-You can check out [the Droidrun GitHub repository](https://github.com/droidrun/droidrun) - your feedback and contributions are welcome!
+You can check out [the Mobilerun GitHub repository](https://github.com/droidrun/mobilerun) - your feedback and contributions are welcome!
 
 ### Contributing
 
@@ -41,3 +41,9 @@ We welcome fixes, docs, and new example projects.
 - Keep examples self-contained with `main.py`, `requirements.txt`, and an `agents/` folder.
 - Include a short README in any new example and sample data/assets if needed.
 - Include a demo video which describes what you created.
+
+### Related projects
+
+- [`mobilerun`](https://github.com/droidrun/mobilerun) - the open-source mobile automation framework these examples are built on.
+- [Mobilerun Documentation](https://docs.mobilerun.ai) - full docs for the framework and platform.
+- [`mobilerun-examples`](https://github.com/droidrun/mobilerun-examples) - production-minded examples for the Mobilerun Cloud API (TypeScript task runner, Python signed-webhook receiver).
